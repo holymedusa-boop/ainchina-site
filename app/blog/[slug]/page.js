@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'zai-glm-5-4-loop-transformer-750b-frontier-2026': {
+    metaTitle: "The Model That Thinks Twice: How Z.AI's GLM-5.4 Plans to Beat Three-Trillion-Parameter Rivals With 750 Billion",
+    metaDescription: "On November 23, 2026, a Beijing-based AI lab did something that would have been unthinkable eighteen months ago: it released a frontier AI model with no benchmark leaderboard, no capability table,...",
+    keywords: '',
+  },
   'cxmt-dram-breakthrough-china-memory-oligopoly-2026': {
     metaTitle: "The Fourth Horseman: How CXMT Cracked the DRAM Oligopoly and Rewired the AI Memory Map",
     metaDescription: "On the morning of October 13, 2026, traders in Seoul opened their terminals to a sight that has become rare in the modern semiconductor era: Samsung Electronics shares down 8%, SK Hynix down 9%, and...",
