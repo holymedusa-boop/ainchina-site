@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-swarm-strategy-no-single-point-failure-2026': {
+    metaTitle: "China's AI Swarm: Why a Dozen Labs Beat One Champion",
+    metaDescription: "The conference room on the fifth floor of the Capitol Visitor Center had no windows, no cameras, and no public transcript. On the morning of November 29, 2026, Nvidia CEO Jensen Huang sat at a long...",
+    keywords: '["China AI", "DeepSeek", "Qwen", "Kimi K3.1", "GLM-5.3", "AI swarm strategy", "open weight models", "Meituan LongCat", "Xiaomi MiMo", "Chinese AI labs"]',
+  },
   'tencent-oridtp-ai-peptide-drug-design-nature-2026': {
     metaTitle: "Inside ORIDTP: The AI Platform That Designed Obesity and Cancer Peptides in a Shenzhen Lab",
     metaDescription: "On November 25, 2026, a team of researchers at Tencent's AI for Life Sciences Lab in Shenzhen did something that most AI drug discovery programs have yet to accomplish: they published a Nature paper...",
