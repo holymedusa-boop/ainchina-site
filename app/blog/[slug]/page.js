@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'tencent-oridtp-ai-peptide-drug-design-nature-2026': {
+    metaTitle: "Inside ORIDTP: The AI Platform That Designed Obesity and Cancer Peptides in a Shenzhen Lab",
+    metaDescription: "On November 25, 2026, a team of researchers at Tencent's AI for Life Sciences Lab in Shenzhen did something that most AI drug discovery programs have yet to accomplish: they published a Nature paper...",
+    keywords: '',
+  },
   'zai-glm-5-4-loop-transformer-750b-frontier-2026': {
     metaTitle: "The Model That Thinks Twice: How Z.AI's GLM-5.4 Plans to Beat Three-Trillion-Parameter Rivals With 750 Billion",
     metaDescription: "On November 23, 2026, a Beijing-based AI lab did something that would have been unthinkable eighteen months ago: it released a frontier AI model with no benchmark leaderboard, no capability table,...",
