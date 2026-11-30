@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'alibaba-qwen-t-head-chip-independence-2026': {
+    metaTitle: "The Chip Declaration: How Alibaba's Decision to Train Qwen on Its Own Silicon Changes China's AI Calculus",
+    metaDescription: "On November 19, 2026, during Alibaba Group's third-quarter earnings call, CEO Eddie Wu made a disclosure that reordered the strategic picture of Chinese artificial intelligence in a single sentence....",
+    keywords: '',
+  },
   'china-ai-short-drama-revolution-seedance-hongguo-2026': {
     metaTitle: "How AI Ate Chinese Television: 550,000 Dramas in 10 Months",
     metaDescription: "Zhang Hansheng never went to film school. Until last March, the 54-year-old had no connection to the entertainment industry. His six-person team includes a former ride-hailing driver, a delivery...",
