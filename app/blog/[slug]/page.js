@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-short-drama-revolution-seedance-hongguo-2026': {
+    metaTitle: "How AI Ate Chinese Television: 550,000 Dramas in 10 Months",
+    metaDescription: "Zhang Hansheng never went to film school. Until last March, the 54-year-old had no connection to the entertainment industry. His six-person team includes a former ride-hailing driver, a delivery...",
+    keywords: '["China AI", "AI short drama", "Seedance 2.0", "Hongguo", "ByteDance", "Kling AI", "micro drama", "AI video generation", "Chinese entertainment", "AI film production", "Kuaishou", "Tencent"]',
+  },
   'china-ai-swarm-strategy-no-single-point-failure-2026': {
     metaTitle: "China's AI Swarm: Why a Dozen Labs Beat One Champion",
     metaDescription: "The conference room on the fifth floor of the Capitol Visitor Center had no windows, no cameras, and no public transcript. On the morning of November 29, 2026, Nvidia CEO Jensen Huang sat at a long...",
