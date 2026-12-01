@@ -51,7 +51,7 @@ const postMetadata = {
   },
   'china-ai-swarm-strategy-no-single-point-failure-2026': {
     metaTitle: "China's AI Swarm: Why a Dozen Labs Beat One Champion",
-    metaDescription: "The conference room on the fifth floor of the Capitol Visitor Center had no windows, no cameras, and no public transcript. On the morning of November 29, 2026, Nvidia CEO Jensen Huang sat at a long...",
+    metaDescription: "The conference room on the fifth floor of the Capitol Visitor Center has no windows, no cameras, and no public transcript. On December 1, 2026, Nvidia CEO Jensen Huang is scheduled to sit at its long...",
     keywords: '["China AI", "DeepSeek", "Qwen", "Kimi K3.1", "GLM-5.3", "AI swarm strategy", "open weight models", "Meituan LongCat", "Xiaomi MiMo", "Chinese AI labs"]',
   },
   'tencent-oridtp-ai-peptide-drug-design-nature-2026': {
