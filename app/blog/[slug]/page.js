@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "On November 19, 2026, during Alibaba Group's third-quarter earnings call, CEO Eddie Wu made a disclosure that reordered the strategic picture of Chinese artificial intelligence in a single sentence....",
     keywords: '',
   },
+  'china-humanoid-robot-shakeout-boom-bust-paradox-2026': {
+    metaTitle: "The Humanoid Paradox: China's Robot Boom Is Having Its First Hangover",
+    metaDescription: "On the morning of November 3, 2026, a spokesperson for China's National Development and Reform Commission stood at a podium in Beijing and said something no government official had said publicly...",
+    keywords: '["China humanoid robots", "robot shakeout", "Unitree IPO", "AGIBOT", "UBTECH", "embodied AI funding", "China robotics bubble", "NDRC warning", "physical AI", "humanoid robot market 2026"]',
+  },
   'china-ai-short-drama-revolution-seedance-hongguo-2026': {
     metaTitle: "How AI Ate Chinese Television: 550,000 Dramas in 10 Months",
     metaDescription: "Zhang Hansheng never went to film school. Until last March, the 54-year-old had no connection to the entertainment industry. His six-person team includes a former ride-hailing driver, a delivery...",
