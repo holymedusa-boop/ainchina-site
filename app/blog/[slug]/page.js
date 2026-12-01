@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-10000-robot-mandate-november-deadline-2026': {
+    metaTitle: "China's 10,000-Robot Mandate Just Hit Its Deadline. The Numbers Tell a Strange Story.",
+    metaDescription: "On the morning of November 30, 2026, industrial and information technology bureaus across ten Chinese provinces submitted progress reports to a joint task force in Beijing. The reports were the...",
+    keywords: '["China humanoid robots", "10,000 robot mandate", "MIIT", "embodied AI", "AgiBot", "Unitree", "UBTECH", "robot deployment", "China AI policy", "humanoid robot production"]',
+  },
   'alibaba-qwen-t-head-chip-independence-2026': {
     metaTitle: "The Chip Declaration: How Alibaba's Decision to Train Qwen on Its Own Silicon Changes China's AI Calculus",
     metaDescription: "On November 19, 2026, during Alibaba Group's third-quarter earnings call, CEO Eddie Wu made a disclosure that reordered the strategic picture of Chinese artificial intelligence in a single sentence....",
