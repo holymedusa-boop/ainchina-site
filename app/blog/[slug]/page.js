@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-two-truths-wall-trillion-yuan-machine-2026': {
+    metaTitle: "The Two Truths of China AI: A Wall That Leaks and a Machine That Grows",
+    metaDescription: "On December 1, 2026, Jensen Huang sat before two House committees — Foreign Affairs and the Select Committee on the Chinese Communist Party — for roughly twelve hours of closed-door testimony. Under...",
+    keywords: '["China AI industry", "Nvidia chip smuggling", "Jensen Huang testimony", "export controls", "MIIT 1.2 trillion yuan", "Huawei Ascend", "AI chip gray market", "semiconductor enforcement", "China AI compute", "dual-stack AI"]',
+  },
   'china-10000-robot-mandate-november-deadline-2026': {
     metaTitle: "China's 10,000-Robot Mandate Just Hit Its Deadline. The Numbers Tell a Strange Story.",
     metaDescription: "On the morning of November 30, 2026, industrial and information technology bureaus across ten Chinese provinces submitted progress reports to a joint task force in Beijing. The reports were the...",
