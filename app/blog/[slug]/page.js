@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "On the morning of November 30, 2026, industrial and information technology bureaus across ten Chinese provinces submitted progress reports to a joint task force in Beijing. The reports were the...",
     keywords: '["China humanoid robots", "10,000 robot mandate", "MIIT", "embodied AI", "AgiBot", "Unitree", "UBTECH", "robot deployment", "China AI policy", "humanoid robot production"]',
   },
+  'nvidia-southeast-asia-chip-halt-china-compute-backfire-2026': {
+    metaTitle: "Nvidia's Southeast Asia Chip Halt: The Blockade That Will Backfire",
+    metaDescription: "On November 26, 2026, Nvidia did something it had never done before. The world's most valuable chip company told its manufacturing partners — Dell, Supermicro, and others — to stop shipping AI...",
+    keywords: '["Nvidia Southeast Asia", "China AI compute", "export controls", "remote access rule", "ByteDance Malaysia", "Huawei Ascend", "AI chip smuggling", "Semiconductor", "China AI infrastructure", "compute sovereignty"]',
+  },
   'alibaba-qwen-t-head-chip-independence-2026': {
     metaTitle: "The Chip Declaration: How Alibaba's Decision to Train Qwen on Its Own Silicon Changes China's AI Calculus",
     metaDescription: "On November 19, 2026, during Alibaba Group's third-quarter earnings call, CEO Eddie Wu made a disclosure that reordered the strategic picture of Chinese artificial intelligence in a single sentence....",
