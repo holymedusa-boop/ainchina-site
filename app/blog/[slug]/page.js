@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'sugon-8000-gordon-bell-prize-china-supercluster-2026': {
+    metaTitle: "The 100,000-Card Experiment: How China's First All-Domestic AI Supercluster Won Computing's Nobel Prize",
+    metaDescription: "On the evening of November 19, 2026, in a convention hall in Chicago, the Association for Computing Machinery announced the winner of the 2026 Gordon Bell Prize — the award widely regarded as the...",
+    keywords: '["Sugon 8000", "Dengfeng supercluster", "Gordon Bell Prize 2026", "FeMo cofactor", "SC26", "China supercomputing", "Hygon DCU", "scaleFabric", "exascale computing", "China AI infrastructure", "National Supercomputing Internet"]',
+  },
   'china-ai-two-truths-wall-trillion-yuan-machine-2026': {
     metaTitle: "The Two Truths of China AI: A Wall That Leaks and a Machine That Grows",
     metaDescription: "On December 1, 2026, Jensen Huang sat before two House committees — Foreign Affairs and the Select Committee on the Chinese Communist Party — for roughly twelve hours of closed-door testimony. Under...",
