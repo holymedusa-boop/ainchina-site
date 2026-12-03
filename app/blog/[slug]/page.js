@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "On December 1, 2026, Jensen Huang sat before two House committees — Foreign Affairs and the Select Committee on the Chinese Communist Party — for roughly twelve hours of closed-door testimony. Under...",
     keywords: '["China AI industry", "Nvidia chip smuggling", "Jensen Huang testimony", "export controls", "MIIT 1.2 trillion yuan", "Huawei Ascend", "AI chip gray market", "semiconductor enforcement", "China AI compute", "dual-stack AI"]',
   },
+  'china-tech-giants-nvidia-exodus-domestic-chip-pivot-2026': {
+    metaTitle: "The Great Chip Migration: How Tencent, Alibaba, and ByteDance Finally Walked Away From Nvidia",
+    metaDescription: "On the morning of December 2, 2026, procurement directors at three of the world's largest technology companies opened the same document: a budget draft for the 2027 fiscal year. For the first time in...",
+    keywords: '["China AI chips", "Nvidia export controls", "Tencent Nvidia budget", "Alibaba domestic chips", "ByteDance AI", "Huawei Ascend 950", "Cambricon", "Enflame", "China semiconductor", "AI compute sovereignty"]',
+  },
   'china-10000-robot-mandate-november-deadline-2026': {
     metaTitle: "China's 10,000-Robot Mandate Just Hit Its Deadline. The Numbers Tell a Strange Story.",
     metaDescription: "On the morning of November 30, 2026, industrial and information technology bureaus across ten Chinese provinces submitted progress reports to a joint task force in Beijing. The reports were the...",
