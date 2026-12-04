@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'alibaba-qwen4-35b-a3b-open-weights-paradox-2026': {
+    metaTitle: "The 114GB Download That Runs Like a 3B: Inside Alibaba's Qwen4-35B-A3B",
+    metaDescription: "At 02:45 UTC on December 3, 2026, a repository appeared on Hugging Face. No press release, no launch livestream, no teaser campaign. Just 33 safetensors shards totaling 56.8 billion parameters in...",
+    keywords: '',
+  },
   'minimax-m4-china-frontier-model-compute-constraints-2026': {
     metaTitle: "MiniMax M4: The 2.74-Trillion-Parameter Model Built for a World Without Nvidia",
     metaDescription: "MiniMax M4 is not the largest AI model ever built. It is not the cheapest. It did not top a single benchmark against the best proprietary systems from Anthropic, OpenAI, or Google. And yet, its...",
