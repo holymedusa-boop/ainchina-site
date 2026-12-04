@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'minimax-m4-china-frontier-model-compute-constraints-2026': {
+    metaTitle: "MiniMax M4: The 2.74-Trillion-Parameter Model Built for a World Without Nvidia",
+    metaDescription: "MiniMax M4 is not the largest AI model ever built. It is not the cheapest. It did not top a single benchmark against the best proprietary systems from Anthropic, OpenAI, or Google. And yet, its...",
+    keywords: '["MiniMax M4", "China AI", "Huawei Ascend 950DT", "sparse attention", "MSA2", "MFlashKV", "open weight model", "China chip constraints", "frontier model", "MoE architecture", "AI pricing"]',
+  },
   'sugon-8000-gordon-bell-prize-china-supercluster-2026': {
     metaTitle: "The 100,000-Card Experiment: How China's First All-Domestic AI Supercluster Won Computing's Nobel Prize",
     metaDescription: "On the evening of November 19, 2026, in a convention hall in Chicago, the Association for Computing Machinery announced the winner of the 2026 Gordon Bell Prize — the award widely regarded as the...",
