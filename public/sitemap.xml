@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- Generated: 2026-12-01T03:51:26.493Z -->
-  <!-- Total Posts: 336 -->
+  <!-- Generated: 2026-12-05T02:10:28.892Z -->
+  <!-- Total Posts: 344 -->
 
   <!-- Homepage -->
   <url>
     <loc>https://www.ainchina.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
   <!-- Blog Index -->
   <url>
     <loc>https://www.ainchina.com/blog/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -31,12 +31,60 @@
   <!-- HTML Sitemap -->
   <url>
     <loc>https://www.ainchina.com/sitemap/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <!-- AI -->
+  <url>
+    <loc>https://www.ainchina.com/blog/alibaba-qwen4-35b-a3b-open-weights-paradox-2026/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.ainchina.com/blog/us-china-chip-war-december-escalation-huang-testimony-2026/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.ainchina.com/blog/minimax-m4-china-frontier-model-compute-constraints-2026/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.ainchina.com/blog/sugon-8000-gordon-bell-prize-china-supercluster-2026/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.ainchina.com/blog/china-ai-two-truths-wall-trillion-yuan-machine-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.ainchina.com/blog/china-tech-giants-nvidia-exodus-domestic-chip-pivot-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.ainchina.com/blog/china-10000-robot-mandate-november-deadline-2026/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.ainchina.com/blog/nvidia-southeast-asia-chip-halt-china-compute-backfire-2026/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
   <url>
     <loc>https://www.ainchina.com/blog/alibaba-qwen-t-head-chip-independence-2026/</loc>
     <lastmod>2026-12-01</lastmod>
@@ -76,31 +124,31 @@
   <url>
     <loc>https://www.ainchina.com/blog/cxmt-dram-breakthrough-china-memory-oligopoly-2026/</loc>
     <lastmod>2026-11-28</lastmod>
-    <changefreq>daily</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/moonshot-kimi-for-science-20k-research-credits-2026/</loc>
     <lastmod>2026-11-28</lastmod>
-    <changefreq>daily</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/china-78-international-ai-standards-samr-global-governance-2026/</loc>
     <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/xpeng-turing-vla3-iron-humanoid-physical-ai-2026/</loc>
     <lastmod>2026-11-27</lastmod>
-    <changefreq>daily</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/apple-intelligence-qwen-china-december-rollout-2026/</loc>
     <lastmod>2026-11-25</lastmod>
-    <changefreq>daily</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
@@ -340,43 +388,43 @@
   <url>
     <loc>https://www.ainchina.com/blog/kimi-k3-1-pro-open-weights-export-control-escape-hatch-2026/</loc>
     <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/kimi-k3-1-pro-open-weights-frontier-gap-2026/</loc>
     <lastmod>2026-11-05</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/apple-qwen-iphone-china-ai-partnership-2026/</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/china-ai-inference-era-crosses-threshold-175-trillion-tokens-2026/</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/qwen-weight-space-programming-open-weight-laboratory-2026/</loc>
     <lastmod>2026-11-03</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/wuzhen-summit-open-source-ai-global-tech-rules-2026/</loc>
     <lastmod>2026-11-03</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.ainchina.com/blog/huawei-ascend-950-supernode-deepseek-nvidia-export-controls-2026/</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
@@ -750,7 +798,7 @@
   <url>
     <loc>https://www.ainchina.com/blog/china-ai-stock-correction-star50-bubble-burst-480-billion-2026/</loc>
     <lastmod>2026-11-02</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>

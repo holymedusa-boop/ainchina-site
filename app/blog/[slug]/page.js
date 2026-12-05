@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "At 02:45 UTC on December 3, 2026, a repository appeared on Hugging Face. No press release, no launch livestream, no teaser campaign. Just 33 safetensors shards totaling 56.8 billion parameters in...",
     keywords: '',
   },
+  'us-china-chip-war-december-escalation-huang-testimony-2026': {
+    metaTitle: "Two Curtains, One Chip: The US-China Export Control War Reaches Its December Breaking Point",
+    metaDescription: "On December 3, 2026, Nvidia CEO Jensen Huang sat before the Senate Banking Committee and said five words that reframed three years of chip war doctrine: \"Computers are being smuggled with our chips...",
+    keywords: '["US China chip war", "export controls", "Jensen Huang Senate testimony", "Nvidia smuggling", "MOFCOM Announcement 48", "China AI export controls", "tech iron curtain", "Huawei Ascend", "domestic chip pivot", "AI geopolitics"]',
+  },
   'minimax-m4-china-frontier-model-compute-constraints-2026': {
     metaTitle: "MiniMax M4: The 2.74-Trillion-Parameter Model Built for a World Without Nvidia",
     metaDescription: "MiniMax M4 is not the largest AI model ever built. It is not the cheapest. It did not top a single benchmark against the best proprietary systems from Anthropic, OpenAI, or Google. And yet, its...",
