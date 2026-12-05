@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'deepseek-deepinfer-ascend-software-cuda-hegemony-2026': {
+    metaTitle: "The Software End-Run: How DeepSeek's DeepInfer Just Cracked Nvidia's CUDA Moat from the Inside",
+    metaDescription: "For three years, the question framing China's AI chip ambitions has been deceptively simple: can Huawei build silicon that matches Nvidia?",
+    keywords: '["DeepSeek DeepInfer", "Huawei Ascend 950", "CUDA alternative", "China AI chips", "open source inference", "CANN ecosystem", "Huawei Cloud overseas", "AI inference optimization", "DeepSeek V4.1 Flash", "Nvidia competition"]',
+  },
   'alibaba-qwen4-35b-a3b-open-weights-paradox-2026': {
     metaTitle: "The 114GB Download That Runs Like a 3B: Inside Alibaba's Qwen4-35B-A3B",
     metaDescription: "At 02:45 UTC on December 3, 2026, a repository appeared on Hugging Face. No press release, no launch livestream, no teaser campaign. Just 33 safetensors shards totaling 56.8 billion parameters in...",
