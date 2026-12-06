@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-rejects-ai-slowdown-development-first-governance-2026': {
+    metaTitle: "China Rejects the AI Slowdown: Why Beijing Is Betting on Speed While the West Hits the Brakes",
+    metaDescription: "On November 30, Anthropic CEO Dario Amodei published the second part of his essay We Must Pace the Frontier, announced that his company was delaying pretraining of its next frontier model by at least...",
+    keywords: '["China AI policy", "AI slowdown debate", "Dario Amodei", "Sam Altman", "Gao Wen", "AI governance China", "frontier AI regulation", "development first AI", "China AI strategy", "global AI race 2026"]',
+  },
   'china-ai-data-rules-reversal-training-rights-2026': {
     metaTitle: "The Great Unlock: How China Rewrote Its Data Laws to Feed the AI Age",
     metaDescription: "Since November 26, China's National Data Bureau has been collecting public feedback on a document with a deceptively bureaucratic title: Several Opinions on Improving Data Rules to Empower Artificial...",
