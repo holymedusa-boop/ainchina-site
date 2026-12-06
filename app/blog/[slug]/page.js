@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-data-rules-reversal-training-rights-2026': {
+    metaTitle: "The Great Unlock: How China Rewrote Its Data Laws to Feed the AI Age",
+    metaDescription: "Since November 26, China's National Data Bureau has been collecting public feedback on a document with a deceptively bureaucratic title: Several Opinions on Improving Data Rules to Empower Artificial...",
+    keywords: '["China data rules", "National Data Bureau", "AI training data", "data property rights", "derivative data", "China AI policy", "data elements market", "AI governance", "data circulation", "China AI 2026"]',
+  },
   'deepseek-deepinfer-ascend-software-cuda-hegemony-2026': {
     metaTitle: "The Software End-Run: How DeepSeek's DeepInfer Just Cracked Nvidia's CUDA Moat from the Inside",
     metaDescription: "For three years, the question framing China's AI chip ambitions has been deceptively simple: can Huawei build silicon that matches Nvidia?",
