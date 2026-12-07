@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'apple-intelligence-china-qwen-ios-27-launch-december-2026': {
+    metaTitle: "Two Years Late and Worth the Wait: Apple Intelligence Finally Arrives in China — Powered by Qwen",
+    metaDescription: "This month, roughly 250 million Chinese iPhone users will open their Settings app and see something they have never seen before: an Apple Intelligence toggle. The December rollout of iOS 27.3 ends a two-year wait and installs Alibaba's Qwen as the default AI brain inside the world's most valuable consumer device ecosystem in its second-largest market. The deal rewrites the rules of global AI competition.",
+    keywords: '',
+  },
   'china-rejects-ai-slowdown-development-first-governance-2026': {
     metaTitle: "China Rejects the AI Slowdown: Why Beijing Is Betting on Speed While the West Hits the Brakes",
     metaDescription: "On November 30, Anthropic CEO Dario Amodei published the second part of his essay We Must Pace the Frontier, announced that his company was delaying pretraining of its next frontier model by at least...",
