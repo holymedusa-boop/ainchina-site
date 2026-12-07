@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-labs-physical-ai-robot-brain-race-2026': {
+    metaTitle: "When AI Grows a Body: How China's Frontier Labs Converged on Physical Intelligence",
+    metaDescription: "On December 1, 2026, a handful of job postings appeared on DeepSeek's careers page. They did not advertise roles for language-model pretraining or agent-data pipelines — the positions that built the...",
+    keywords: '["China AI", "physical AI", "embodied intelligence", "DeepSeek", "Moonshot AI", "Unitree", "humanoid robots", "MiniMax M4", "robot foundation models", "China robotics 2026"]',
+  },
   'apple-intelligence-china-qwen-ios-27-launch-december-2026': {
     metaTitle: "Two Years Late and Worth the Wait: Apple Intelligence Finally Arrives in China — Powered by Qwen",
     metaDescription: "This month, roughly 250 million Chinese iPhone users will open their Settings app and see something they have never seen before: an Apple Intelligence toggle. The December rollout of iOS 27.3 ends a two-year wait and installs Alibaba's Qwen as the default AI brain inside the world's most valuable consumer device ecosystem in its second-largest market. The deal rewrites the rules of global AI competition.",
