@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "On December 1, 2026, a handful of job postings appeared on DeepSeek's careers page. They did not advertise roles for language-model pretraining or agent-data pipelines — the positions that built the...",
     keywords: '["China AI", "physical AI", "embodied intelligence", "DeepSeek", "Moonshot AI", "Unitree", "humanoid robots", "MiniMax M4", "robot foundation models", "China robotics 2026"]',
   },
+  'deepseek-open-weights-gates-risk-framework-2026': {
+    metaTitle: "The Company That Gave Away the Future Just Put a Lock on the Door: DeepSeek's Open-Source Reckoning",
+    metaDescription: "On December 3, 2026, a document appeared on DeepSeek's website with a title that would have been unthinkable eighteen months ago: AI Systemic Risk Management Policy Summary. It runs to a few pages....",
+    keywords: '["DeepSeek", "open weights", "AI safety policy", "China AI", "systemic risk", "MIT license", "frontier models", "open source AI", "DeepSeek V4", "AI governance 2026"]',
+  },
   'apple-intelligence-china-qwen-ios-27-launch-december-2026': {
     metaTitle: "Two Years Late and Worth the Wait: Apple Intelligence Finally Arrives in China — Powered by Qwen",
     metaDescription: "This month, roughly 250 million Chinese iPhone users will open their Settings app and see something they have never seen before: an Apple Intelligence toggle. The December rollout of iOS 27.3 ends a two-year wait and installs Alibaba's Qwen as the default AI brain inside the world's most valuable consumer device ecosystem in its second-largest market. The deal rewrites the rules of global AI competition.",
