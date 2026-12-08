@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-shopping-agents-agentic-commerce-2026': {
+    metaTitle: "The Agent Decides What You Buy: How China Handed Its Shopping Cart to AI",
+    metaDescription: "On a Tuesday evening in Hangzhou, a woman in her thirties opens the JD.com app with no product in mind. Her washing machine has been making a sound she does not like. Instead of typing \"washing...",
+    keywords: '["China AI", "agentic commerce", "AI shopping agents", "JD Dongdong", "Tmall AI tokens", "Douyin chatbot shopping", "agentic AI", "China e-commerce 2026", "AI agent checkout", "MOFCOM AI rules"]',
+  },
   'china-ai-labs-physical-ai-robot-brain-race-2026': {
     metaTitle: "When AI Grows a Body: How China's Frontier Labs Converged on Physical Intelligence",
     metaDescription: "On December 1, 2026, a handful of job postings appeared on DeepSeek's careers page. They did not advertise roles for language-model pretraining or agent-data pipelines — the positions that built the...",
