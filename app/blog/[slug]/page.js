@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "On a Tuesday evening in Hangzhou, a woman in her thirties opens the JD.com app with no product in mind. Her washing machine has been making a sound she does not like. Instead of typing \"washing...",
     keywords: '["China AI", "agentic commerce", "AI shopping agents", "JD Dongdong", "Tmall AI tokens", "Douyin chatbot shopping", "agentic AI", "China e-commerce 2026", "AI agent checkout", "MOFCOM AI rules"]',
   },
+  'china-robot-export-controls-announcement-63-2026': {
+    metaTitle: "The Export License Nobody Expected: How China Put a Lock on the World's Robot Supply",
+    metaDescription: "On November 30, 2026, China's Ministry of Commerce and the General Administration of Customs jointly published a document that most of the world missed. Announcement No. 63 runs to a few pages of...",
+    keywords: '["China robot export controls", "Announcement No. 63", "MOFCOM", "humanoid robots", "robotics export license", "technology sovereignty", "China AI policy", "embodied AI", "Unitree", "robot supply chain 2026"]',
+  },
   'china-ai-labs-physical-ai-robot-brain-race-2026': {
     metaTitle: "When AI Grows a Body: How China's Frontier Labs Converged on Physical Intelligence",
     metaDescription: "On December 1, 2026, a handful of job postings appeared on DeepSeek's careers page. They did not advertise roles for language-model pretraining or agent-data pipelines — the positions that built the...",
