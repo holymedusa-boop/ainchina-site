@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'amazon-ergo-us-catches-up-china-open-weights-2026': {
+    metaTitle: "The 1.1-Trillion-Parameter Admission: What Amazon Ergo Reveals About China's Open-Weights Dominance",
+    metaDescription: "Peter DeSantis stood on stage at AWS re:Invent in Las Vegas on December 1, 2026, and said something no American tech executive has ever said out loud: the open-weight AI models that enterprises...",
+    keywords: '["Amazon Ergo", "China open-weights AI", "Kimi K3.1 Pro", "DeepSeek", "Qwen", "Moonshot AI", "open source AI 2026", "US-China AI competition", "AWS Bedrock", "AI geopolitics", "open-weights dominance"]',
+  },
   'china-ai-shopping-agents-agentic-commerce-2026': {
     metaTitle: "The Agent Decides What You Buy: How China Handed Its Shopping Cart to AI",
     metaDescription: "On a Tuesday evening in Hangzhou, a woman in her thirties opens the JD.com app with no product in mind. Her washing machine has been making a sound she does not like. Instead of typing \"washing...",
