@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "Peter DeSantis stood on stage at AWS re:Invent in Las Vegas on December 1, 2026, and said something no American tech executive has ever said out loud: the open-weight AI models that enterprises...",
     keywords: '["Amazon Ergo", "China open-weights AI", "Kimi K3.1 Pro", "DeepSeek", "Qwen", "Moonshot AI", "open source AI 2026", "US-China AI competition", "AWS Bedrock", "AI geopolitics", "open-weights dominance"]',
   },
+  'smic-china-ai-chip-manufacturing-bottleneck-2026': {
+    metaTitle: "SMIC's Impossible Job: The $12 Billion Factory Setting China's AI Speed Limit",
+    metaDescription: "The numbers came in at 8:00 PM Shanghai time on November 12, 2026, and by any conventional measure, they were spectacular. SMIC — Semiconductor Manufacturing International Corporation, China's...",
+    keywords: '["SMIC", "China semiconductor", "AI chip manufacturing", "Huawei Ascend", "Cambricon", "DUV lithography", "7nm China", "chip foundry", "China AI bottleneck", "semiconductor supply chain 2026", "CXMT HBM", "multi-patterning"]',
+  },
   'china-ai-shopping-agents-agentic-commerce-2026': {
     metaTitle: "The Agent Decides What You Buy: How China Handed Its Shopping Cart to AI",
     metaDescription: "On a Tuesday evening in Hangzhou, a woman in her thirties opens the JD.com app with no product in mind. Her washing machine has been making a sound she does not like. Instead of typing \"washing...",
