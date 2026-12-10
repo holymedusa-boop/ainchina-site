@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'deepseek-250-billion-shanghai-star-ipo-2026': {
+    metaTitle: "The $250 Billion Question: DeepSeek's Audacious Bid to Redefine China's AI Capital Markets",
+    metaDescription: "The Reuters exclusive landed on the afternoon of December 10 like a stone dropped into already turbulent waters: DeepSeek, the Hangzhou-based AI lab that had upended the global artificial...",
+    keywords: '',
+  },
   'amazon-ergo-us-catches-up-china-open-weights-2026': {
     metaTitle: "The 1.1-Trillion-Parameter Admission: What Amazon Ergo Reveals About China's Open-Weights Dominance",
     metaDescription: "Peter DeSantis stood on stage at AWS re:Invent in Las Vegas on December 1, 2026, and said something no American tech executive has ever said out loud: the open-weight AI models that enterprises...",
