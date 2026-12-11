@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'nvidia-china-zero-huawei-cambricon-chip-replacement-2026': {
+    metaTitle: "The Chip Replacement: How China Built a Domestic Empire on NVIDIA's Exit",
+    metaDescription: "In January 2024, NVIDIA CEO Jensen Huang walked onto a Las Vegas stage and declared China a \"vibrant and important market\" for the company's AI chips. He was being diplomatic. The reality was that...",
+    keywords: '',
+  },
   'deepseek-250-billion-shanghai-star-ipo-2026': {
     metaTitle: "The $250 Billion Question: DeepSeek's Audacious Bid to Redefine China's AI Capital Markets",
     metaDescription: "The Reuters exclusive landed on the afternoon of December 10 like a stone dropped into already turbulent waters: DeepSeek, the Hangzhou-based AI lab that had upended the global artificial...",
