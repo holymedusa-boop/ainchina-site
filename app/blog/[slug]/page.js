@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "The Reuters exclusive landed on the afternoon of December 10 like a stone dropped into already turbulent waters: DeepSeek, the Hangzhou-based AI lab that had upended the global artificial...",
     keywords: '',
   },
+  'qwen-svg-baidu-unlimited-svg-china-code-race-2026': {
+    metaTitle: "The SVG Gambit: How China's AI Labs Are Betting That Code Beats Pixels",
+    metaDescription: "The GitHub notification arrived at 3:47 PM Beijing time on December 10, 2026. A developer in Hangzhou — let's call her Lin — had been watching the repository since a cryptic teaser appeared on the...",
+    keywords: '',
+  },
   'amazon-ergo-us-catches-up-china-open-weights-2026': {
     metaTitle: "The 1.1-Trillion-Parameter Admission: What Amazon Ergo Reveals About China's Open-Weights Dominance",
     metaDescription: "Peter DeSantis stood on stage at AWS re:Invent in Las Vegas on December 1, 2026, and said something no American tech executive has ever said out loud: the open-weight AI models that enterprises...",
