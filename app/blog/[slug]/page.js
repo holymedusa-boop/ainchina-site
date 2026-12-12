@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'alibaba-happywan-45-second-video-bytedance-seedance-war-2026': {
+    metaTitle: "The 45-Second Salvo: How Alibaba's HappyWan Declared War on ByteDance's Video Empire",
+    metaDescription: "On December 7, 2026, Alibaba Cloud did something no AI lab had managed before: it shipped a video generation model that produces 45 seconds of coherent, audio-synced video in a single pass — fifty...",
+    keywords: '',
+  },
   'nvidia-china-zero-huawei-cambricon-chip-replacement-2026': {
     metaTitle: "The Chip Replacement: How China Built a Domestic Empire on NVIDIA's Exit",
     metaDescription: "In January 2024, NVIDIA CEO Jensen Huang walked onto a Las Vegas stage and declared China a \"vibrant and important market\" for the company's AI chips. He was being diplomatic. The reality was that...",
