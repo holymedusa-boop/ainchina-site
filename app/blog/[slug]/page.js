@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-token-economy-500-trillion-daily-infrastructure-reshaping-2026': {
+    metaTitle: "The Token Tsunami: How 500 Trillion Daily Tokens Are Reshaping China's AI Infrastructure",
+    metaDescription: "On the morning of December 10, 2026, the Grand Ballroom of the China National Convention Center in Beijing filled earlier than usual. The 21st China IDC Industry Annual Conference — the data center...",
+    keywords: '',
+  },
   'ai-cryptography-panic-december-2026-china-pqc-migration-response-2026': {
     metaTitle: "The Panic That Vindicated Beijing: How December's AI Cryptography Shock Played to China's Strength",
     metaDescription: "On the morning of December 2, 2026, the United States National Security Agency did something it almost never does: it told the world, in effect, that the mathematical foundations of the internet's...",
