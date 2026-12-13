@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'ai-cryptography-panic-december-2026-china-pqc-migration-response-2026': {
+    metaTitle: "The Panic That Vindicated Beijing: How December's AI Cryptography Shock Played to China's Strength",
+    metaDescription: "On the morning of December 2, 2026, the United States National Security Agency did something it almost never does: it told the world, in effect, that the mathematical foundations of the internet's...",
+    keywords: '',
+  },
   'alibaba-happywan-45-second-video-bytedance-seedance-war-2026': {
     metaTitle: "The 45-Second Salvo: How Alibaba's HappyWan Declared War on ByteDance's Video Empire",
     metaDescription: "On December 7, 2026, Alibaba Cloud did something no AI lab had managed before: it shipped a video generation model that produces 45 seconds of coherent, audio-synced video in a single pass — fifty...",
