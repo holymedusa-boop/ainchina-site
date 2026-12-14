@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "On the morning of December 10, 2026, the Grand Ballroom of the China National Convention Center in Beijing filled earlier than usual. The 21st China IDC Industry Annual Conference — the data center...",
     keywords: '',
   },
+  'stepfun-step-5-dark-horse-tops-china-ai-rankings-2026': {
+    metaTitle: "The Dark Horse Nobody Picked: How StepFun Step 5 Topped China's AI Rankings",
+    metaDescription: "If you ask a developer in San Francisco or Berlin to name China's leading AI labs, you will get the same three names almost every time: DeepSeek, the efficiency-obsessed disrupter from Hangzhou....",
+    keywords: '',
+  },
   'ai-cryptography-panic-december-2026-china-pqc-migration-response-2026': {
     metaTitle: "The Panic That Vindicated Beijing: How December's AI Cryptography Shock Played to China's Strength",
     metaDescription: "On the morning of December 2, 2026, the United States National Security Agency did something it almost never does: it told the world, in effect, that the mathematical foundations of the internet's...",
