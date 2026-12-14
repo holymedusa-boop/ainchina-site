@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'deepseek-v4-1-flash-benchmarks-miss-real-story-2026': {
+    metaTitle: "What the Benchmarks Miss: DeepSeek V4.1 Flash and the Quiet End of the Chip War",
+    metaDescription: "The headlines on December 14, 2026, followed a familiar script. DeepSeek released a new model — V4.1 Flash \"1214,\" named for its release date — and the tech press immediately reached for the...",
+    keywords: '',
+  },
   'china-token-economy-500-trillion-daily-infrastructure-reshaping-2026': {
     metaTitle: "The Token Tsunami: How 500 Trillion Daily Tokens Are Reshaping China's AI Infrastructure",
     metaDescription: "On the morning of December 10, 2026, the Grand Ballroom of the China National Convention Center in Beijing filled earlier than usual. The 21st China IDC Industry Annual Conference — the data center...",
