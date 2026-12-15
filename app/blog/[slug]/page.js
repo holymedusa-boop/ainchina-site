@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "The headlines on December 14, 2026, followed a familiar script. DeepSeek released a new model — V4.1 Flash \"1214,\" named for its release date — and the tech press immediately reached for the...",
     keywords: '',
   },
+  'fable-5-qwen4-distillation-coding-beast-open-weights-2026': {
+    metaTitle: "The Fifty-Step Heist: How Claude Fable 5 Became a Qwen4 'Coding Beast' Overnight",
+    metaDescription: "On the morning of December 15, 2026, a thread climbed Hacker News with a irresistible headline: Fable 5 — Anthropic's flagship, the model that tops the Artificial Analysis Intelligence Index at 65...",
+    keywords: '',
+  },
   'china-token-economy-500-trillion-daily-infrastructure-reshaping-2026': {
     metaTitle: "The Token Tsunami: How 500 Trillion Daily Tokens Are Reshaping China's AI Infrastructure",
     metaDescription: "On the morning of December 10, 2026, the Grand Ballroom of the China National Convention Center in Beijing filled earlier than usual. The 21st China IDC Industry Annual Conference — the data center...",
