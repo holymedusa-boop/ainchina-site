@@ -94,6 +94,14 @@ Third: When the story broke and the pressure became unsustainable, Jensen Huang 
 
 The governance implications are staggering. The chief executive who was the suspected target of a Chinese intelligence operation is the same executive who lobbied Washington to reopen chip sales to China. The president who was briefed on the operation is the same president who negotiated a 25% revenue share on those reopened sales. The agency whose investigations stalled is the same agency that grants the export licenses.
 
+| Stakeholder | Role in Legal Channel | Role in Shadow Channel | Conflict |
+|-------------|----------------------|----------------------|----------|
+| Nvidia | Ships licensed Hopper 200 to ~10 approved buyers | Chips diverted via Super Micro; CEO targeted by surveillance | Revenue vs. security |
+| Super Micro | Server assembler with compliance process | Co-founder allegedly orchestrated dummy server scheme | Governance vs. growth |
+| Megaspeed | Blocked by Super Micro compliance (Feb 2025) | Alleged intermediary for Chinese military-affiliated recipients | Commercial vs. intelligence |
+| U.S. Government | Licenses capped at 75K chips, 25% revenue share | DOJ prosecuting; surveillance revealed; President briefed | Policy vs. enforcement |
+| Jensen Huang | Industry's most powerful lobbyist for China access | Suspected target of Chinese intelligence operation | Advocacy vs. exposure |
+
 Alice Huang's name was quietly removed from Megaspeed's corporate documents after the scrutiny began. Whether she remains close to Jensen Huang is unknown. What is known is that Nvidia has not quantified what it now spends on protecting its chief executive from this category of contact, and the company's filings contain no risk disclosure addressing the situation.
 
 ---
