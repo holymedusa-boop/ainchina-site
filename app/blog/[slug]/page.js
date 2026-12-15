@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'us-china-chip-smuggling-doj-superseding-indictment-megaspeed-2026': {
+    metaTitle: "The Dummy Server Trick: How America's Chip Smuggling Crackdown Reached Nvidia's Inner Circle",
+    metaDescription: "The warehouse was supposed to hold thousands of servers awaiting inspection. Instead, investigators found rows of hollow metal shells — dummy machines with serial numbers copied from real ones,...",
+    keywords: '',
+  },
   'deepseek-v4-1-flash-benchmarks-miss-real-story-2026': {
     metaTitle: "What the Benchmarks Miss: DeepSeek V4.1 Flash and the Quiet End of the Chip War",
     metaDescription: "The headlines on December 14, 2026, followed a familiar script. DeepSeek released a new model — V4.1 Flash \"1214,\" named for its release date — and the tech press immediately reached for the...",
