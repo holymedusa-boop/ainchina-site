@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'seedance-2-6-china-video-model-five-way-war-2026': {
+    metaTitle: "Seedance 2.6 and the Five-Model December War for China's AI Video Crown",
+    metaDescription: "The wuxia short film opened with a man who should not exist. On screen, a 60-year-old Jet Li — the real one, credited as creative director — faced the 25-year-old version of himself, the Fang Shiyu...",
+    keywords: '',
+  },
   'huawei-ascend-million-chips-tenfold-growth-china-ai-sovereignty-2026': {
     metaTitle: "One Million Chips Later: How Huawei's Ascend Went from Sanctioned to China's AI Backbone",
     metaDescription: "On December 11, 2026, Huawei's rotating chairman Eric Xu Zhijun stood before the company's global core supply partners and delivered a set of numbers that would have been unthinkable seven years ago....",
