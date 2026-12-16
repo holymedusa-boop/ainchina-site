@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'huawei-ascend-million-chips-tenfold-growth-china-ai-sovereignty-2026': {
+    metaTitle: "One Million Chips Later: How Huawei's Ascend Went from Sanctioned to China's AI Backbone",
+    metaDescription: "On December 11, 2026, Huawei's rotating chairman Eric Xu Zhijun stood before the company's global core supply partners and delivered a set of numbers that would have been unthinkable seven years ago....",
+    keywords: '',
+  },
   'us-china-chip-smuggling-doj-superseding-indictment-megaspeed-2026': {
     metaTitle: "The Dummy Server Trick: How America's Chip Smuggling Crackdown Reached Nvidia's Inner Circle",
     metaDescription: "The warehouse was supposed to hold thousands of servers awaiting inspection. Instead, investigators found rows of hollow metal shells — dummy machines with serial numbers copied from real ones,...",
