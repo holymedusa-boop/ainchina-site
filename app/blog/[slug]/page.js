@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'nvidia-35-billion-freeze-china-cloud-pivot-2026': {
+    metaTitle: "The $35 Billion Freeze: How China's Cloud Giants Are Rewiring AI Spending Away From NVIDIA",
+    metaDescription: "The message arrived on a Tuesday morning, Beijing time, in the way these things always arrive: not as an announcement, but as a silence. Procurement teams at three of China's largest technology...",
+    keywords: '',
+  },
   'deepseek-flash-1214-thirteen-cent-coding-frontier-2026': {
     metaTitle: "DeepSeek-V4.1-Flash-1214: The Thirteen-Cent Coding Frontier Nobody Saw Coming",
     metaDescription: "At 1:30 AM on December 17, 2026, a benchmark result landed on Hacker News that should have been impossible by the economics of the AI industry. DeepSeek-V4.1-Flash-1214 — a model whose API costs...",
