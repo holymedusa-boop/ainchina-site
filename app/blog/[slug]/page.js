@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'deepseek-flash-1214-thirteen-cent-coding-frontier-2026': {
+    metaTitle: "DeepSeek-V4.1-Flash-1214: The Thirteen-Cent Coding Frontier Nobody Saw Coming",
+    metaDescription: "At 1:30 AM on December 17, 2026, a benchmark result landed on Hacker News that should have been impossible by the economics of the AI industry. DeepSeek-V4.1-Flash-1214 — a model whose API costs...",
+    keywords: '',
+  },
   'seedance-2-6-china-video-model-five-way-war-2026': {
     metaTitle: "Seedance 2.6 and the Five-Model December War for China's AI Video Crown",
     metaDescription: "The wuxia short film opened with a man who should not exist. On screen, a 60-year-old Jet Li — the real one, credited as creative director — faced the 25-year-old version of himself, the Fang Shiyu...",
