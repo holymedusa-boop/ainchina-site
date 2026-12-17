@@ -4,7 +4,7 @@ date: "2026-12-18"
 author: "AIinChina"
 meta_title: "The $35B Freeze: China's Cloud Giants Abandon NVIDIA"
 description: "Nvidia froze $35B in China chip orders this week. Now Tencent, Alibaba and ByteDance are redirecting their 2027 budgets to Huawei, Enflame and T-Head."
-image: "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1200&q=80"
+image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1200&q=80"
 tags: ["China AI", "NVIDIA", "Huawei", "Tencent", "Alibaba", "ByteDance", "AI Chips", "Export Controls", "Cloud Computing", "Semiconductors"]
 ---
 
@@ -48,6 +48,9 @@ This is what distinguishes December 2026 from the earlier export-control rounds.
 | Volume inference | 3M+ RTX Pro 5500 cards | $35B+ at list | Serving economy at scale | Huawei Ascend 310P/910C, Cambricon MLU590, Enflame S60 |
 | Overseas workaround | Cloud instances on foreign GPU capacity | ~$4–6B/yr (est.) | Training when domestic insufficient | Being dismantled by US remote-access curbs |
 | Gray market | Diverted flagship GPUs | ~$2.5B (indicted scheme) | Gap-filling under scarcity | Prosecution risk now concentrated on individuals |
+
+![A procurement cycle that once ran on NVIDIA roadmap slides now runs on contingency whiteboards](https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80)
+*Budget re-planning sessions like this one have replaced product launches as the defining meetings of China's AI infrastructure teams this quarter.*
 
 The third and fourth rows matter more than their dollar values suggest. The overseas workaround — renting capacity on Southeast Asian and Middle Eastern clouds stocked with NVIDIA hardware — had become the standard escape valve for Chinese frontier labs. The US remote-access restrictions reported in early December deliberately squeezed that valve, requiring case-by-case review of cloud access for Chinese entities. Combined with the [December 8 superseding indictment](/blog/us-china-chip-smuggling-doj-superseding-indictment-megaspeed-2026/), which moved enforcement from seizing products to prosecuting people, the message to anyone operating in the gray zone was unmistakable.
 
@@ -93,6 +96,9 @@ Then there is the long tail, and the long tail is where the December freeze does
 | Biren | Bili 20X series | HK IPO +76% day one; 12k+ telecom units | Chiplet architecture, optical interconnect | Software ecosystem maturity |
 | Enflame | S60 series | Tencent-qualified supplier | Datacenter inference, power efficiency | Funding runway |
 | MetaX | N-series | Revenue doubling amid domestic push | Gaming-adjacent compute, graphics | Export-adjacent revenue exposure |
+
+![The software migration teams moving CUDA workloads to CANN, Neuware, and MUSA have become some of the most sought-after engineers in Beijing and Shenzhen](https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&q=80)
+*Porting a production inference stack between hardware ecosystems is unglamorous work that decides whether procurement pivots succeed.*
 
 The software question — the one that has anchored every skeptical analysis of Chinese silicon since 2019 — has shifted in a way that deserves its own section, because it is the section most observers are still getting wrong.
 
