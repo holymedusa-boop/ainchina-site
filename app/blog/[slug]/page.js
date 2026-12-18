@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'deepseek-robot-investment-empire-embodied-ai-2026': {
+    metaTitle: "DeepSeek's Real 2026 Release Wasn't a Model. It Was a Cap Table.",
+    metaDescription: "On the afternoon of December 17, 2026, a routine corporate registration update in Beijing sent a quiet shock through China's venture capital community. Grid Robotics (理格万物), a three-month-old startup...",
+    keywords: '',
+  },
   'nvidia-35-billion-freeze-china-cloud-pivot-2026': {
     metaTitle: "The $35 Billion Freeze: How China's Cloud Giants Are Rewiring AI Spending Away From NVIDIA",
     metaDescription: "The message arrived on a Tuesday morning, Beijing time, in the way these things always arrive: not as an announcement, but as a silence. Procurement teams at three of China's largest technology...",
