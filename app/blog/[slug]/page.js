@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-monetization-gap-anthropic-revenue-q3-2026': {
+    metaTitle: "China Serves the World's AI Tokens. Anthropic Banks the Money.",
+    metaDescription: "At 10 AM Beijing time on December 18, 2026, the quarterly deck from CounterPoint Research landed on the screens of analysts from Zhongguancun to Sand Hill Road, and within an hour it had produced the...",
+    keywords: '',
+  },
   'deepseek-robot-investment-empire-embodied-ai-2026': {
     metaTitle: "DeepSeek's Real 2026 Release Wasn't a Model. It Was a Cap Table.",
     metaDescription: "On the afternoon of December 17, 2026, a routine corporate registration update in Beijing sent a quiet shock through China's venture capital community. Grid Robotics (理格万物), a three-month-old startup...",
