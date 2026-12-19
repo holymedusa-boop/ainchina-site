@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "At 10 AM Beijing time on December 18, 2026, the quarterly deck from CounterPoint Research landed on the screens of analysts from Zhongguancun to Sand Hill Road, and within an hour it had produced the...",
     keywords: '',
   },
+  'china-ai-workplace-war-alibaba-tencent-bytedance-consolidation-2026': {
+    metaTitle: "Three Armies, One Desk: How China's AI Giants Stopped Fighting for Users and Started Fighting for Workdays",
+    metaDescription: "The internal announcement went out on the morning of December 9, 2026, and by lunch it had been screenshotted across every tech group chat in Hangzhou. Alibaba was establishing a new Enterprise AI...",
+    keywords: '',
+  },
   'deepseek-robot-investment-empire-embodied-ai-2026': {
     metaTitle: "DeepSeek's Real 2026 Release Wasn't a Model. It Was a Cap Table.",
     metaDescription: "On the afternoon of December 17, 2026, a routine corporate registration update in Beijing sent a quiet shock through China's venture capital community. Grid Robotics (理格万物), a three-month-old startup...",
