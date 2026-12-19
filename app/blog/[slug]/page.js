@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-compute-crunch-chip-squeeze-ascend-pivot-2026': {
+    metaTitle: "The Chip Squeeze: How America's Compute Blockade Slowed China's AI Boom — and Forced a Huawei Pivot",
+    metaDescription: "On December 18, China's most influential business magazine made an unusual editorial choice. Caixin Weekly, the country's premier financial publication, dedicated its entire cover story to a single...",
+    keywords: '',
+  },
   'china-ai-monetization-gap-anthropic-revenue-q3-2026': {
     metaTitle: "China Serves the World's AI Tokens. Anthropic Banks the Money.",
     metaDescription: "At 10 AM Beijing time on December 18, 2026, the quarterly deck from CounterPoint Research landed on the screens of analysts from Zhongguancun to Sand Hill Road, and within an hour it had produced the...",
