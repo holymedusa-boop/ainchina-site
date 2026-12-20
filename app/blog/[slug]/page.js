@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "On December 18, China's most influential business magazine made an unusual editorial choice. Caixin Weekly, the country's premier financial publication, dedicated its entire cover story to a single...",
     keywords: '',
   },
+  'china-open-source-ai-stack-qwen4-deepseek-infrastructure-2026': {
+    metaTitle: "The Infrastructure Takeover: How China's Open-Source AI Stack Quietly Became the World's Default",
+    metaDescription: "On December 2, something remarkable appeared in OpenRouter's daily rankings. The two most-used AI models on the planet — measured by actual token volume, not press releases — were DeepSeek V4.1 Flash...",
+    keywords: '',
+  },
   'china-ai-monetization-gap-anthropic-revenue-q3-2026': {
     metaTitle: "China Serves the World's AI Tokens. Anthropic Banks the Money.",
     metaDescription: "At 10 AM Beijing time on December 18, 2026, the quarterly deck from CounterPoint Research landed on the screens of analysts from Zhongguancun to Sand Hill Road, and within an hour it had produced the...",
