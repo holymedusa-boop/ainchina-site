@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-agent-die-off-standalone-product-winter-qclaw-2026': {
+    metaTitle: "Eight Products Dead in Ten Months: The Standalone AI App Is Dying, and China's Giants Are Killing It",
+    metaDescription: "The story of 2026's first quarter has already become legend inside China's tech industry. In January, an open-source personal agent framework — known to its devoted users as the \"lobster,\" for the...",
+    keywords: '',
+  },
   'china-ai-compute-crunch-chip-squeeze-ascend-pivot-2026': {
     metaTitle: "The Chip Squeeze: How America's Compute Blockade Slowed China's AI Boom — and Forced a Huawei Pivot",
     metaDescription: "On December 18, China's most influential business magazine made an unusual editorial choice. Caixin Weekly, the country's premier financial publication, dedicated its entire cover story to a single...",
