@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "The story of 2026's first quarter has already become legend inside China's tech industry. In January, an open-source personal agent framework — known to its devoted users as the \"lobster,\" for the...",
     keywords: '',
   },
+  'us-senate-chip-export-controls-ai-overwatch-match-china-2026': {
+    metaTitle: "The Senate Just Passed America's Toughest Chip Controls. The 18-Month Clock on China's AI Starts Now.",
+    metaDescription: "In the early hours of Sunday, December 20 in Washington — Sunday evening in Beijing — the US Senate passed a package of semiconductor export-control legislation and dispatched it to the House of...",
+    keywords: '',
+  },
   'china-ai-compute-crunch-chip-squeeze-ascend-pivot-2026': {
     metaTitle: "The Chip Squeeze: How America's Compute Blockade Slowed China's AI Boom — and Forced a Huawei Pivot",
     metaDescription: "On December 18, China's most influential business magazine made an unusual editorial choice. Caixin Weekly, the country's premier financial publication, dedicated its entire cover story to a single...",
