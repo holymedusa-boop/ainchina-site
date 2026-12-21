@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-token-factory-economy-ciyuan-compute-billing-2026': {
+    metaTitle: "China Built the World's First Token Factory Economy. 500 Trillion Daily Tokens Are Just the Beginning.",
+    metaDescription: "On December 9, China's Ministry of Industry and Information Technology (MIIT) issued a notice standardizing how internet data centers bill for AI compute services. The directive requires provincial...",
+    keywords: '',
+  },
   'china-ai-agent-die-off-standalone-product-winter-qclaw-2026': {
     metaTitle: "Eight Products Dead in Ten Months: The Standalone AI App Is Dying, and China's Giants Are Killing It",
     metaDescription: "The story of 2026's first quarter has already become legend inside China's tech industry. In January, an open-source personal agent framework — known to its devoted users as the \"lobster,\" for the...",
