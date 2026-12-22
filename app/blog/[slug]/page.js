@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-counterstrike-chip-law-rare-earth-arsenal-2026': {
+    metaTitle: "Congress Passed America's Toughest Chip Law. China's Counterstrike Arsenal Is the Real Story.",
+    metaDescription: "On December 22, China's Commerce Ministry vowed countermeasures after the US Congress passed the Export Controls Modernization Act. The headlines track what Washington blocked. The more consequential question is what Beijing blocks back — and China's leverage over the atoms beneath the chips may matter more than America's control of the chips themselves.",
+    keywords: '["China countermeasures US chip law", "Export Controls Modernization Act 2026", "MATCH Act", "gallium germanium export controls", "rare earth leverage", "China MOFCOM", "semiconductor supply chain", "China AI policy", "trade war 2026", "critical minerals"]',
+  },
   'china-400-trillion-token-phenomenon-doubao-scale-war-2026': {
     metaTitle: "The 400 Trillion Token Phenomenon: How Doubao Rewrote the Rules of AI Scale",
     metaDescription: "ByteDance's Doubao just crossed 400 trillion daily tokens — more than double its June volume and roughly 6x year-over-year. One model family now processes more AI interactions per day than most countries consume in a month. Here's how it happened, and why the rest of the world should pay attention.",
