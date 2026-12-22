@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-400-trillion-token-phenomenon-doubao-scale-war-2026': {
+    metaTitle: "The 400 Trillion Token Phenomenon: How Doubao Rewrote the Rules of AI Scale",
+    metaDescription: "ByteDance's Doubao just crossed 400 trillion daily tokens — more than double its June volume and roughly 6x year-over-year. One model family now processes more AI interactions per day than most countries consume in a month. Here's how it happened, and why the rest of the world should pay attention.",
+    keywords: '',
+  },
   'china-token-factory-economy-ciyuan-compute-billing-2026': {
     metaTitle: "China Built the World's First Token Factory Economy. 500 Trillion Daily Tokens Are Just the Beginning.",
     metaDescription: "On December 9, China's Ministry of Industry and Information Technology (MIIT) issued a notice standardizing how internet data centers bill for AI compute services. The directive requires provincial...",
