@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'intel-22-billion-china-bet-nvidia-collapse-chip-reshuffle-2026': {
+    metaTitle: "Intel Just Secured a $22 Billion Lifeline From China. Nvidia Lost the Same Market.",
+    metaDescription: "On December 22, reports confirmed that ByteDance, Alibaba, and Tencent pledged over two million orders for Intel's Crescent Island AI chips — a deal worth up to $22 billion. It is the clearest signal yet that the great China AI chip reshuffle has begun, and the ground is moving under Nvidia's feet.",
+    keywords: '["Intel Crescent Island China", "Nvidia China collapse", "ByteDance Alibaba Tencent Intel chips", "AI chip export controls 2026", "China AI compute pivot", "semiconductor reshuffle", "Crescent Island vs RTX Pro 5500", "China domestic AI chips", "Huawei Ascend Intel competition", "US chip export ban"]',
+  },
   'china-counterstrike-chip-law-rare-earth-arsenal-2026': {
     metaTitle: "Congress Passed America's Toughest Chip Law. China's Counterstrike Arsenal Is the Real Story.",
     metaDescription: "On December 22, China's Commerce Ministry vowed countermeasures after the US Congress passed the Export Controls Modernization Act. The headlines track what Washington blocked. The more consequential question is what Beijing blocks back — and China's leverage over the atoms beneath the chips may matter more than America's control of the chips themselves.",
