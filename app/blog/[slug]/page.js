@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "On December 22, China's Commerce Ministry vowed countermeasures after the US Congress passed the Export Controls Modernization Act. The headlines track what Washington blocked. The more consequential question is what Beijing blocks back — and China's leverage over the atoms beneath the chips may matter more than America's control of the chips themselves.",
     keywords: '["China countermeasures US chip law", "Export Controls Modernization Act 2026", "MATCH Act", "gallium germanium export controls", "rare earth leverage", "China MOFCOM", "semiconductor supply chain", "China AI policy", "trade war 2026", "critical minerals"]',
   },
+  'moonshot-kimi-k3-2-flash-speed-cost-war-china-ai-2026': {
+    metaTitle: "Moonshot Built a $0.30 Flash Model. The Speed War Just Changed China's AI Arithmetic.",
+    metaDescription: "On December 21, Moonshot AI launched Kimi K3.2 Flash — its first speed-and-cost-optimized model, priced at $0.30 per million input tokens with a 1M context window. It is the latest move in a flash-tier price war that is quietly rewriting the economics of AI deployment across China.",
+    keywords: '["Kimi K3.2 Flash", "Moonshot AI", "flash model China", "DeepSeek V4.1 Flash", "China AI pricing war", "1M context window", "Huawei Ascend 950DT", "AI speed tier", "Chinese LLM benchmarks", "agentic coding China"]',
+  },
   'china-400-trillion-token-phenomenon-doubao-scale-war-2026': {
     metaTitle: "The 400 Trillion Token Phenomenon: How Doubao Rewrote the Rules of AI Scale",
     metaDescription: "ByteDance's Doubao just crossed 400 trillion daily tokens — more than double its June volume and roughly 6x year-over-year. One model family now processes more AI interactions per day than most countries consume in a month. Here's how it happened, and why the rest of the world should pay attention.",
