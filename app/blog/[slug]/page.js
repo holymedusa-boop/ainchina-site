@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-looped-model-revolution-nvidia-recurrent-depth-architecture-2026': {
+    metaTitle: "China Looped, NVIDIA Followed: The Recurrent-Depth Revolution Rewriting AI Architecture",
+    metaDescription: "NVIDIA's Dory2.0 — a 4B-parameter model that outperforms 26B giants — is built on looped transformer architecture pioneered by Chinese labs under compute constraints. The innovation arrow now points from Shenzhen to Santa Clara, and it changes everything we thought we knew about who leads AI.",
+    keywords: '',
+  },
   'intel-22-billion-china-bet-nvidia-collapse-chip-reshuffle-2026': {
     metaTitle: "Intel Just Secured a $22 Billion Lifeline From China. Nvidia Lost the Same Market.",
     metaDescription: "On December 22, reports confirmed that ByteDance, Alibaba, and Tencent pledged over two million orders for Intel's Crescent Island AI chips — a deal worth up to $22 billion. It is the clearest signal yet that the great China AI chip reshuffle has begun, and the ground is moving under Nvidia's feet.",
