@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-telecom-xing41-285b-ascend-frontier-model-2026': {
+    metaTitle: "The 93% Solution: How China Telecom Trained a 285B Frontier Model Without a Single Nvidia GPU",
+    metaDescription: "China Telecom's Xing4.1-Preview matches 93% of Nvidia-equivalent training efficiency using 8,192 Huawei Ascend 910C chips and the MindSpore framework. Open-sourced under Apache 2.0 with 1M context and agentic coding capabilities, it marks the moment China's domestic AI stack became reproducible engineering rather than aspirational policy.",
+    keywords: '',
+  },
   'china-looped-model-revolution-nvidia-recurrent-depth-architecture-2026': {
     metaTitle: "China Looped, NVIDIA Followed: The Recurrent-Depth Revolution Rewriting AI Architecture",
     metaDescription: "NVIDIA's Dory2.0 — a 4B-parameter model that outperforms 26B giants — is built on looped transformer architecture pioneered by Chinese labs under compute constraints. The innovation arrow now points from Shenzhen to Santa Clara, and it changes everything we thought we knew about who leads AI.",
