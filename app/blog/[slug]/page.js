@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'byd-doubao-dilink-ai-cockpit-largest-deployment-2026': {
+    metaTitle: "Four Months to Ship: How BYD and ByteDance Put Doubao in Every Car China Sells",
+    metaDescription: "BYD and Volcano Engine's partnership puts ByteDance's Doubao LLM into the DiLink cockpit of all five BYD brands — Yangwang, Denza, Fang Cheng Bao, Dynasty, Ocean — making it the largest single deployment of a large language model in any automaker's lineup worldwide. The deal signals AI cabins shifting from flagship gimmick to standard equipment.",
+    keywords: '',
+  },
   'china-telecom-xing41-285b-ascend-frontier-model-2026': {
     metaTitle: "The 93% Solution: How China Telecom Trained a 285B Frontier Model Without a Single Nvidia GPU",
     metaDescription: "China Telecom's Xing4.1-Preview matches 93% of Nvidia-equivalent training efficiency using 8,192 Huawei Ascend 910C chips and the MindSpore framework. Open-sourced under Apache 2.0 with 1M context and agentic coding capabilities, it marks the moment China's domestic AI stack became reproducible engineering rather than aspirational policy.",
