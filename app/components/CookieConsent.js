@@ -20,7 +20,11 @@ export default function CookieConsent() {
     }
   }, [])
 
+  // Ads paused 2026-12-26 per user request — AdSense loading disabled.
+  // To re-enable: restore the script injection below.
   const loadAdSense = () => {
+    return // ads paused
+    /*
     if (typeof window === 'undefined') return
     if (document.querySelector('script[data-adsense-loaded]')) return
 
@@ -30,6 +34,7 @@ export default function CookieConsent() {
     script.crossOrigin = 'anonymous'
     script.setAttribute('data-adsense-loaded', 'true')
     document.head.appendChild(script)
+    */
   }
 
   const updateGA4Consent = (consent) => {

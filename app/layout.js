@@ -76,7 +76,7 @@ export default function RootLayout({ children }) {
             `,
           }}
         />
-        <script src="https://quge5.com/88/tag.min.js" data-zone="245313" async data-cfasync="false" />
+        {/* Monetag ads removed 2026-12-26 per user request (ads paused) */}
       </head>
       <body style={{ margin: 0, padding: 0 }}>
         {children}
