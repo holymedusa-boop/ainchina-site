@@ -147,6 +147,12 @@ Three scenarios seem plausible for how the MITNC saga develops.
 
 The most likely near-term outcome is Scenario 2 with elements of Scenario 3. Anthropic is unlikely to reverse course quickly — the policy was announced by co-founder Sam McCandlish, suggesting deep institutional commitment. And while a legal challenge is plausible, Anthropic may calculate that the reputational cost of suing open-source developers outweighs the competitive cost of being excluded from a growing but still minority segment of the ecosystem.
 
+| Scenario | Trigger | Anthropic Response | Impact on Chinese AI Labs | Likelihood |
+|----------|---------|-------------------|--------------------------|------------|
+| Reversal | Sustained developer + enterprise pressure | Lifts or symmetricizes pretraining block | Existing MITNC repos stay locked; new adoption stops | Low (25%) |
+| Permanent Feature | Anthropic holds firm | None — accepts exclusion | Continued asymmetric access to growing MITNC commons | High (50%) |
+| Legal Challenge | Anthropic tests enforceability | Sues or files declaratory judgment | Uncertainty freeze; potential invalidation of license | Medium (25%) |
+
 ![Network infrastructure representing the digital commons at the center of the MITNC debate](https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=800)
 *The MITNC debate raises a fundamental question: who controls the digital commons that trains the next generation of AI? (Image: Unsplash)*
 
