@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "MiniMax M4 went from 6% to 88.7% on chip-design benchmarks and laid out a 4.27M-gate accelerator using only Chinese EDA tools. What it means, and the gaps.",
     keywords: '',
   },
+  'waico-china-ai-bloc-operations-pax-silica-rivalry-2026': {
+    metaTitle: "WAICO Goes Live: Inside China's 38-Nation AI Bloc and Its Bid to Rival Pax Silica",
+    metaDescription: "China's World AI Cooperation Organization began full operations in Shanghai on December 19, with Foreign Minister Wang Yi warning against a 'silicon curtain.' We compare WAICO and Pax Silica — the two competing AI governance blocs carving up the geopolitical landscape.",
+    keywords: '',
+  },
   'byd-doubao-dilink-ai-cockpit-largest-deployment-2026': {
     metaTitle: "Four Months to Ship: How BYD and ByteDance Put Doubao in Every Car China Sells",
     metaDescription: "BYD and Volcano Engine's partnership puts ByteDance's Doubao LLM into the DiLink cockpit of all five BYD brands — Yangwang, Denza, Fang Cheng Bao, Dynasty, Ocean — making it the largest single deployment of a large language model in any automaker's lineup worldwide. The deal signals AI cabins shifting from flagship gimmick to standard equipment.",
