@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'mitnc-no-claude-license-china-open-source-advantage-2026': {
+    metaTitle: "The 'No Claude' License Backlash Is a Gift to China's AI Labs — And They Know It",
+    metaDescription: "Anthropic's pretraining block sparked a developer revolt that produced the MITNC-1.0 license — code that everyone except Anthropic can use. Chinese AI labs just inherited a growing open-source commons their biggest Western rival is locked out of.",
+    keywords: '',
+  },
   'minimax-m4-ai-designs-own-chips-eda-china-2026': {
     metaTitle: "AI Is Designing Its Own Chips: MiniMax's EDA Breakthrough",
     metaDescription: "MiniMax M4 went from 6% to 88.7% on chip-design benchmarks and laid out a 4.27M-gate accelerator using only Chinese EDA tools. What it means, and the gaps.",
