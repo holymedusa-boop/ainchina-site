@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'douyin-ai-short-drama-upload-caps-china-content-glut-2026': {
+    metaTitle: "China Made 550,000 AI Short Dramas This Year. Douyin Just Said Enough.",
+    metaDescription: "China's AI-powered micro-drama industry hit industrial scale in 2026 — 2,400 new AI-generated shows per day on Douyin alone. On December 28, the platform began capping uploads for accounts producing 'severely homogeneous' content. The gold rush is over.",
+    keywords: '',
+  },
   'china-generative-ai-711-million-users-half-nation-2026': {
     metaTitle: "711 Million and Counting: How Generative AI Became Part of Daily Life for Half of China",
     metaDescription: "China's generative AI user base hit 711 million in September 2026 — 50.6% of the entire population. The most surprising finding in CNNIC's latest report isn't the scale. It's who is driving the growth.",
