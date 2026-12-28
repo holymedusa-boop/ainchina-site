@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-generative-ai-711-million-users-half-nation-2026': {
+    metaTitle: "711 Million and Counting: How Generative AI Became Part of Daily Life for Half of China",
+    metaDescription: "China's generative AI user base hit 711 million in September 2026 — 50.6% of the entire population. The most surprising finding in CNNIC's latest report isn't the scale. It's who is driving the growth.",
+    keywords: '',
+  },
   'mitnc-no-claude-license-china-open-source-advantage-2026': {
     metaTitle: "The 'No Claude' License Backlash Is a Gift to China's AI Labs — And They Know It",
     metaDescription: "Anthropic's pretraining block sparked a developer revolt that produced the MITNC-1.0 license — code that everyone except Anthropic can use. Chinese AI labs just inherited a growing open-source commons their biggest Western rival is locked out of.",
