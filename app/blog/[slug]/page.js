@@ -39,6 +39,11 @@ const postMetadata = {
     metaDescription: "China's AI-powered micro-drama industry hit industrial scale in 2026 — 2,400 new AI-generated shows per day on Douyin alone. On December 28, the platform began capping uploads for accounts producing 'severely homogeneous' content. The gold rush is over.",
     keywords: '',
   },
+  'moore-threads-mtt-s5000-beijing-mobile-jingxin-mdc-2026': {
+    metaTitle: "From Sanctions to 100,000 Cards: How Moore Threads Built China's GPU Backbone in 24 Months",
+    metaDescription: "Two years ago, Moore Threads was on the US Entity List and written off as a CUDA also-ran. Today its MTT S5000 GPUs power Beijing Mobile's 'Jingxin' compute center at full capacity, a 20,000-card cluster is live in Beijing, and the S6000 launch at MDC 2026 aims for 100,000. The story of how China's domestic GPU industry went from survival to scale.",
+    keywords: '',
+  },
   'china-generative-ai-711-million-users-half-nation-2026': {
     metaTitle: "711 Million and Counting: How Generative AI Became Part of Daily Life for Half of China",
     metaDescription: "China's generative AI user base hit 711 million in September 2026 — 50.6% of the entire population. The most surprising finding in CNNIC's latest report isn't the scale. It's who is driving the growth.",
