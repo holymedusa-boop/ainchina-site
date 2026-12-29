@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-first-ai-law-draft-npc-81-articles-2026': {
+    metaTitle: "81 Articles That Will Reshape the World's Largest AI Market: Inside China's First Artificial Intelligence Law",
+    metaDescription: "On December 28, 2026, China's State Council submitted an 81-article draft Artificial Intelligence Law to the National People's Congress — the country's first comprehensive AI statute. Six chapters, five pillars, one undefined category called 'key AI,' and legal liability for safety failures. Here's what we know, what we don't, and why it matters for 711 million AI users.",
+    keywords: '',
+  },
   'douyin-ai-short-drama-upload-caps-china-content-glut-2026': {
     metaTitle: "China Made 550,000 AI Short Dramas This Year. Douyin Just Said Enough.",
     metaDescription: "China's AI-powered micro-drama industry hit industrial scale in 2026 — 2,400 new AI-generated shows per day on Douyin alone. On December 28, the platform began capping uploads for accounts producing 'severely homogeneous' content. The gold rush is over.",
