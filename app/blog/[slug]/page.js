@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'us-china-export-controls-mirror-walls-2026': {
+    metaTitle: "Two Walls, One Week: How the US and China Built Parallel Tech Blockades That Take Effect Today",
+    metaDescription: "On December 29, China's export controls on legged robots took effect. On January 1, the US Export Controls Modernization Act becomes law — without the president's signature. Between them: a 331-0 House vote, a presidential reversal, a rare-earth retaliation threat, and a trade truce hanging by a thread. Two superpowers have spent the last week of 2026 erecting mirror-image barriers around the technologies each fears the other will weaponize. Here is what each wall actually does, who it hurts, and what comes next.",
+    keywords: '',
+  },
   'china-first-ai-law-draft-npc-81-articles-2026': {
     metaTitle: "81 Articles That Will Reshape the World's Largest AI Market: Inside China's First Artificial Intelligence Law",
     metaDescription: "On December 28, 2026, China's State Council submitted an 81-article draft Artificial Intelligence Law to the National People's Congress — the country's first comprehensive AI statute. Six chapters, five pillars, one undefined category called 'key AI,' and legal liability for safety failures. Here's what we know, what we don't, and why it matters for 711 million AI users.",
