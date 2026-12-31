@@ -34,6 +34,16 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'xpeng-iron-mass-production-january-2027': {
+    metaTitle: "One Robot Every 2.5 Minutes: XPeng's IRON Humanoid Enters Mass Production",
+    metaDescription: "On the morning of September 8, 2026, a humanoid robot named IRON walked off an assembly line in Guangzhou under its own power. No cables, no teleoperation, no human steadying its elbow. The line it...",
+    keywords: '',
+  },
+  'qwen-audio-4-alibaba-voice-ai-zhenwu-chip-2026': {
+    metaTitle: "Qwen-Audio-4: How Alibaba Taught Its Own Chip to Speak — and Topped the World's Voice Leaderboards",
+    metaDescription: "On December 30, 2026, Alibaba released Qwen-Audio-4 — a family of three voice AI models that top global speech-synthesis leaderboards, understand 153 languages, and hold a conversation well enough to control a code editor. The detail that matters most isn't in the model card: all three were post-trained partly on Alibaba's own Zhenwu 810 silicon, the chip the company hopes will free it from Nvidia's China-market leash. Here is the full story of the voice stack China just built in-house.",
+    keywords: '["Qwen-Audio-4", "Alibaba", "voice AI", "TTS", "ASR", "speech recognition", "Zhenwu 810", "T-Head", "chip sovereignty", "Qwen", "Artificial Analysis", "voice cloning", "China AI"]',
+  },
   'us-china-export-controls-mirror-walls-2026': {
     metaTitle: "Two Walls, One Week: How the US and China Built Parallel Tech Blockades That Take Effect Today",
     metaDescription: "On December 29, China's export controls on legged robots took effect. On January 1, the US Export Controls Modernization Act becomes law — without the president's signature. Between them: a 331-0 House vote, a presidential reversal, a rare-earth retaliation threat, and a trade truce hanging by a thread. Two superpowers have spent the last week of 2026 erecting mirror-image barriers around the technologies each fears the other will weaponize. Here is what each wall actually does, who it hurts, and what comes next.",
