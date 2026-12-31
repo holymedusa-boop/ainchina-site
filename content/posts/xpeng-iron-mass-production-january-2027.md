@@ -135,6 +135,8 @@ Beyond Tesla, the broader competitive field is crowded:
 
 ## The Business Model Question
 
+![A humanoid robot standing in a modern showroom environment, representing commercial deployment](https://images.unsplash.com/photo-1535378917042-10a22c95931a?w=800&q=80)
+
 Building robots at scale is one challenge. Making money from them is another. He Xiaopeng has been unusually forthright about this: "A one-time sale of the robot would not support sustained development." XPeng's answer is a three-layer model: hardware sales, software subscriptions, and an open developer ecosystem.
 
 The hardware-plus-subscription approach mirrors what has worked in the EV industry — sell the car at thin margins, monetize the software and services on top. For IRON, this means the robot's base capability ships with the hardware, but advanced skills, task-specific behaviors, and ongoing intelligence improvements come through subscription. XPeng is also exploring token-based subscriptions, where robots consume computational tokens as they perform tasks — a usage-based pricing model that aligns cost with value delivered.
