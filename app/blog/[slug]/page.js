@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-chip-ecosystem-critical-mass-2026': {
+    metaTitle: "China AI Chip Ecosystem Hits Critical Mass — December 2026",
+    metaDescription: "China Mobile's 11,000 T-Head chip order and three major AI labs adopting Huawei Ascend mark the tipping point for China's domestic AI silicon ecosystem.",
+    keywords: '["China AI chips", "T-Head PPU", "Huawei Ascend", "China Mobile procurement", "domestic AI silicon", "DeepSeek Ascend training", "export controls", "Zhenwu M890", "AI chip IPO", "China compute sovereignty"]',
+  },
   'xpeng-iron-mass-production-january-2027': {
     metaTitle: "One Robot Every 2.5 Minutes: XPeng's IRON Humanoid Enters Mass Production",
     metaDescription: "On the morning of September 8, 2026, a humanoid robot named IRON walked off an assembly line in Guangzhou under its own power. No cables, no teleoperation, no human steadying its elbow. The line it...",
