@@ -34,6 +34,11 @@ function extractToc(content) {
 
 // SEO Metadata for each article
 const postMetadata = {
+  'china-ai-agent-war-tencent-bytedance-alibaba-2027': {
+    metaTitle: "The Agent War: How Tencent, ByteDance, and Alibaba Are Spending Billions to Own China's Work Desktop",
+    metaDescription: "Three companies. One billion yuan in marketing for H1 2027 alone. WorkBuddy, Doubao Work, and QwenWork are fighting for the same desk, and the winner gets more than subscription revenue — it gets the enterprise AI gateway. The conventional wisdom says this is a cash incinerator. The unit economics tell a different story.",
+    keywords: '',
+  },
   'rednote-dots-studio-xiaohongshu-hidden-open-source-ai-power-2027': {
     metaTitle: "The 11 Million Download AI Lab Nobody Saw Coming: RedNote's Dots Studio",
     metaDescription: "On January 1, 2027, the South China Morning Post published a story that landed quietly even by the standards of a holiday news cycle. RedNote — the international face of Xiaohongshu, China's...",
